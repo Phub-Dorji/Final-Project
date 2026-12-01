@@ -39,18 +39,19 @@ body{
 .flex{
   display: flex;
   flex-wrap:wrap;
-  justify-content: center;
-  gap: 10px;
+  justify-content: flex-start;
+  gap: 15px;
   width:100%;
   margin-top:25px;
   min-width: 0;
   padding-top: 25px;
 }
 .flex img{
-  width:1 1 250px;
-  max-width: 300px;
+  flex:0 0 250px;
+  width:250px;
+  max-width: 100%;
   min-width: 0;
-  height: 250px;
+  height: 180px;
   margin-top: 15px;
   object-fit: cover;
 }
@@ -59,14 +60,14 @@ body{
 }
 @media screen and (max-width: 780px) {
   .flex img{
-    max-width:calc(50%-10px);
+    flex-basis: calc(50%-15%);
   }
   
 }
 @media screen and (max-width: 500px) {
   .flex img{
-    max-width: 100%;
     flex-basis: 100%;
+    width: 100%;
     height: auto;
   }
   
