@@ -123,5 +123,5 @@ img {
 }
 .rotate-image{
   transform: rotate(90deg);
-  transform-origin: centre
+  transform-origin: centre;
 }
