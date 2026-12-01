@@ -44,6 +44,7 @@ body{
   width:100%;
   margin-top:25px;
   min-width: 0;
+  padding-top: 25px;
 }
 .flex img{
   width:1 1 250px;
