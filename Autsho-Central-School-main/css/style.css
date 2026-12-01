@@ -42,6 +42,7 @@ body{
   justify-content: center;
   gap: 10px;
   width:100%;
+  margin-top:25px;
   min-width: 0;
 }
 .flex img{
@@ -49,6 +50,7 @@ body{
   max-width: calc(33.333%-10px);
   min-width: 0;
   height: 250px;
+  margin-top: 15px;
   object-fit: cover;
 }
 *{
