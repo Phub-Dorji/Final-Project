@@ -9,6 +9,9 @@ header{
   background-color: lightgray;
   text-align: centre;
 }
+.rotate-image{
+  transform: rotate(90deg);
+}
 body{
   display: block;
   margin: 8px;
