@@ -118,13 +118,17 @@ nav a:focus{
   outline-offset: 3px;
 }
 
-body > a:first-child {
-  display: inline-block;
+.skip-link{
+  position: absolute;
+  top: -100px;
+  left: 10px;
   background-color: darkblue;
-  padding: 10px 15px;
   color: white;
-  text-decoration: none;
-  margin: 10px;
+  paddaing: 10px 15px;
+  z-index: 100;
+}
+.skip-link: foucs{
+  top: 10px;
 }
 img {
   border: 3px solid darkblue;
