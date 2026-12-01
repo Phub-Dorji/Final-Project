@@ -18,17 +18,20 @@ body{
 .school-profile{
   display: block;
   width: 100%;
+  max-widthL 100%;
   height: auto;
+  overflow: visible;
 }
 .school-profile p{
   display: block;
-  text-align: left;
-  position: static;
-  font-size: 1em;
-  margin-top: 0;
-  margin-bottom: 15px;
-  line-height: 1.6;
+  position: relative;
+  width: 100%;
   height: auto;
+  font-size: 20px;
+  line-height: 1.5em;
+  margin:  0 0 20px 0;
+  padding: 0;
+  text-align: left;
 }
 .grid img{
   width:10%;
