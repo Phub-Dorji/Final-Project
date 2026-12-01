@@ -81,40 +81,62 @@ footer{
 }
 nav{
   width: 100%;
+  background-color:#204d91;
   font-size: 150%;
   font-variant: small-caps;
 }
 nav ul{
   display: flex;
-  flex-direction: row;
   justify-content: center;
   align-items: center;
-  gap: 40px;
-  padding: 15px;
+  gap: 15px;
+  padding: 10px;
+  margin: 0;
   list-style: none;
 }
 nav li{
   display: inline-block;
-  width: auto;
-  height: auto;
-  line-height: normal;
-  text-align: center;
-  background-color: none;
 }
 nav a {
+  position: relative;
   display: inline-block;
   color: white;
   text-decoration: none;
-  background-color: darkblue;
-  padding: 8px 12px;
-  white-space: nowrap;
+  padding: 15px 25px;
   border-radius: 12px;
+  transition: background-color 0.4s ease, transform 0.4s ease;
 }
+/* Hover animation*/
 nav a:hover{
   background-color: blue;
+  transform: translateY(-3px);
 }
-nav a:focus{
-  outline: 3px solid orange;
+/*Animated underline*/
+nav a::after{
+  content: "";
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  width: 0;
+  heightL 3px;
+  background-color: white;
+  transition: width 0.4s ease, left 0.4s ease;
+}
+nav a:hover::after{
+  width:65%;
+  left:17%;
+}
+/* Current Page*/
+nav a.current{
+  background-color: #123c7c;
+}
+nav a.current::after{
+  width:65%;
+  left:17.5%;
+}
+/*Keyboard accessibility*/
+nav a:focus-visible{
+  outline:3px solid orange;
   outline-offset: 3px;
 }
 
