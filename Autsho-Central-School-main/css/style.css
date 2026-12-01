@@ -20,8 +20,9 @@ body{
   width: 100%;
 }
 .school-profile p{
-  text-align: justify;
+  text-align: left;
   margin-bottom: 15px;
+  line-height: 1.5px;
 }
 .grid img{
   width:10%;
